@@ -1,0 +1,184 @@
+// <!-- 
+// java scrip assigment(question & Answer 10)
+
+// Q1. JavaScript kya hai?
+// Ans= JavaScript ek programming language hai jo web pages ko interactive banati hai.
+// Iska role buttons, forms aur dynamic content ko control karna hai.
+// Q2. Variable kya hota hai?
+// Ans= Variable data store karne ka container hota hai.
+// JavaScript mein values ko save aur reuse karne ke liye use hota hai.
+// Q3. var, let aur const ka difference?
+// Ans= var function scope hota hai, let block scope hota hai.
+// const ki value change nahi hoti jabke var aur let change ho sakte hain.
+// Q4. Data type kya hoti hai?
+// Ans= Data type batati hai variable kis type ka data rakhta hai.
+// Example: String ("Ali"), Number (10), Boolean (true), Undefined.
+// Q5. Primitive aur Non-Primitive ka difference?
+// Ans= Primitive simple aur single value hoti hai.
+// Non-Primitive complex hoti hai jaise Array aur Object.
+// Q6. Operators kya hotay hain?
+// Ans= Operators operations perform karne ke liye use hotay hain.
+// Example: + (addition), > (comparison), && (logical).
+// Q7. = , == aur === ka difference?
+// Ans= = value assign karta hai.
+// == value compare karta hai aur === value ke sath data type bhi check karta hai.
+// Q8. if else statement kya hoti hai?
+// Ans= if else condition check karne ke liye use hoti hai.
+// Condition true ho to if, warna else chalta hai.
+// Q9. switch case statement kya hoti hai?
+// Ans= switch case multiple options check karne ke liye hoti hai.
+// break statement case ko stop kar deti hai.
+// Q10. if else aur switch case ka comparison
+// Ans=if else complex conditions ke liye hoti hai.
+// switch case fixed values ke liye zyada easy hoti hai.
+
+
+// 20 Questions (Practice / Assignment)
+// Loops (5 Questions)
+// 1. For loop ka syntax aur example
+// for (let i = 1; i <= 5; i++) {
+//   console.log(i);
+// }
+
+// 2 :While loop aur For loop ka difference
+// For loop: Jab start, condition, increment ek hi line me ho.
+// While loop: Jab sirf condition pe loop chalana ho.
+// let i = 1;
+// while (i <= 3) {
+//   console.log(i);
+//   i++;
+// }
+
+// 3 Do...while loop (kam se kam ek baar print hota hai)
+
+// let i = 5;
+// do {
+//   console.log(i);
+// } while (i < 3);
+
+// 4 forEach loop ka use (array ke liye)
+
+// let arr = [10, 20, 30];
+// arr.forEach(function(value) {
+//   console.log(value);
+// });
+
+// Functions (7 Questions)
+// 6. Normal function (2 numbers ka sum return kare):
+// Copy code
+// Js
+// function sum(a, b) {
+//   return a + b;
+// }
+// 7. Arrow function (string ko uppercase kare):
+// Copy code
+// Js
+// const toUpper = (str) => str.toUpperCase();
+// 8. Anonymous function (setTimeout me use):
+// Copy code
+// Js
+// setTimeout(function () {
+//   console.log("Hello");
+// }, 1000);
+// 9. Parameter aur return ka example:
+// Copy code
+// Js
+// function square(num) {
+//   return num * num;
+// }
+// 10. Function ke andar loop (1 se 10 print):
+// Copy code
+// Js
+// function printNumbers() {
+//   for (let i = 1; i <= 10; i++) {
+//     console.log(i);
+//   }
+// }
+// 11. Function ke andar nested if-else (marks grading):
+// Copy code
+// Js
+// function grade(marks) {
+//   if (marks >= 90) {
+//     console.log("A+");
+//   } else if (marks >= 80) {
+//     console.log("A");
+//   } else if (marks >= 70) {
+//     console.log("B");
+//   } else {
+//     console.log("Fail");
+//   }
+// }
+// 12. Function ke benefits aur use case:
+// Code reuse hota hai
+// Code clean aur readable hota hai
+// Easy debugging
+// // Large programs ko small parts me divide karta hai
+
+// Nested if else + Switch (5 Questions)
+
+// 13. Nested if-else (age check + message return):
+// Copy code
+// Js
+// function checkAge(age) {
+//   if (age >= 18) {
+//     if (age >= 60) {
+//       return "Senior Citizen";
+//     } else {
+//       return "Adult";
+//     }
+//   } else {
+//     return "Minor";
+//   }
+// }
+// 14. Switch case (day ka name print):
+// Copy code
+// Js
+// let day = 3;
+
+// switch (day) {
+//   case 1:
+//     console.log("Monday");
+//     break;
+//   case 2:
+//     console.log("Tuesday");
+//     break;
+//   case 3:
+//     console.log("Wednesday");
+//     break;
+//   default:
+//     console.log("Invalid Day");
+// }
+// 15. If-else aur switch ka difference (2 points):
+// If-else complex conditions (>, <, &&) ke liye use hota hai
+// Switch fixed values compare karne ke liye simple aur readable hota hai
+// 16. Nested if-else + loop (array traverse, even numbers print):
+// Copy code
+// Js
+// function printEven(arr) {
+//   for (let i = 0; i < arr.length; i++) {
+//     if (arr[i] % 2 === 0) {
+//       console.log(arr[i]);
+//     }
+//   }
+// }
+// 17. Switch case me default ka role:
+// Jab koi case match na kare to default execute hota hai
+// Error handling ya fallback message ke liye use hota hai
+
+// Section 1: Variables & Data Types (5 Questions)
+
+// 1. Explain the difference between var, let, and const with examples showing scope
+// difference.?
+// Ans:"var → function-scoped
+// let → block-scoped
+// const → block-scoped (value change nahi hoti)
+// Copy code
+// Js
+// if (true) {
+//   var a = 1;
+//   let b = 2;
+//   const c = 3;
+// }
+// console.log(a); // 1
+// // console.log(b); error
+// // console.log(c); error"
